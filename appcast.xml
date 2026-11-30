@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Adaptive Notch</title>
+        <item>
+            <title>0.1.0</title>
+            <pubDate>Mon, 30 Nov 2026 09:28:47 +0100</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://raw.githubusercontent.com/YosefAr717/adaptive-notch-releases/main/AdaptiveNotch-0.1.0.zip" length="5438848" type="application/octet-stream" sparkle:edSignature="MQMqlXkrNUEUSsGd/smwtYe2Jg6LFfINQo6irsoiDu7F5uJwHoilaSUElBo0ADUdeiTp6BqqZ+NCl/gObbHsDQ=="/>
+        </item>
+    </channel>
+</rss>
