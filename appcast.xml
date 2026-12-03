@@ -3,13 +3,13 @@
     <channel>
         <title>Adaptive Notch</title>
         <item>
-            <title>0.1.0</title>
-            <pubDate>Mon, 30 Nov 2026 09:28:47 +0100</pubDate>
-            <sparkle:version>2</sparkle:version>
-            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <title>0.1.1</title>
+            <pubDate>Thu, 03 Dec 2026 16:05:53 +0200</pubDate>
+            <sparkle:version>3</sparkle:version>
+            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://raw.githubusercontent.com/YosefAr717/adaptive-notch-releases/main/AdaptiveNotch-0.1.0.zip" length="5438848" type="application/octet-stream" sparkle:edSignature="MQMqlXkrNUEUSsGd/smwtYe2Jg6LFfINQo6irsoiDu7F5uJwHoilaSUElBo0ADUdeiTp6BqqZ+NCl/gObbHsDQ=="/>
+            <enclosure url="https://raw.githubusercontent.com/YosefAr717/adaptive-notch-releases/main/AdaptiveNotch-0.1.1.zip" length="5446170" type="application/octet-stream" sparkle:edSignature="roYe+o2i9Cyk8GpqsMHyAIifWd2f5FWEayNs/H0YejF73fXRq6WAGrO9OiVwcJhGvHpYPn3GFSCLN/D/QggSBw=="/>
         </item>
     </channel>
 </rss>
