@@ -3,6 +3,20 @@
     <channel>
         <title>Adaptive Notch</title>
         <item>
+            <title>0.1.4</title>
+            <pubDate>Fri, 04 Dec 2026 12:19:12 +0200</pubDate>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>0.1.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://raw.githubusercontent.com/YosefAr717/adaptive-notch-releases/main/AdaptiveNotch-0.1.4.zip" length="5475123" type="application/octet-stream" sparkle:edSignature="Ap1f+msQmLuDPDOoyAsrxMLRYVqO+ehBaTmZI5NUVRrcoAKVkZBppHmvmRZ42K7eFQay2trF161/bUZHC4eSBA=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/YosefAr717/adaptive-notch-releases/main/Adaptive%20Notch6-5.delta" sparkle:deltaFrom="5" length="503882" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="9I0zAMrZxCuKg41OM9SB3uBbDiJWDOElLB7FHzfnCJUnlZdXfZst3Jz7UjUjmG/uXCL2aoEy/7YMarFanoI2Cw=="/>
+                <enclosure url="https://raw.githubusercontent.com/YosefAr717/adaptive-notch-releases/main/Adaptive%20Notch6-4.delta" sparkle:deltaFrom="4" length="628126" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="XuboVGlv/zLa65a0kzLUEcIkDrWGi5/LLrHcaW+eFhF0YRS9wg2nfAMEBAH68w7QL8ZFOk8iA2V/GFzZpRFbCw=="/>
+                <enclosure url="https://raw.githubusercontent.com/YosefAr717/adaptive-notch-releases/main/Adaptive%20Notch6-3.delta" sparkle:deltaFrom="3" length="692890" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="NfsdYdrB4rCyxqEEOviZ5o69PHFhDTQdAcK4x69eyRqRqp5MRnyZPFQEVjOsDTzYtw+ZQ7/L9EwsQJcGB7kTAg=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>0.1.3</title>
             <pubDate>Fri, 04 Dec 2026 00:50:30 +0200</pubDate>
             <sparkle:version>5</sparkle:version>
@@ -26,15 +40,6 @@
             <sparkle:deltas>
                 <enclosure url="https://raw.githubusercontent.com/YosefAr717/adaptive-notch-releases/main/Adaptive%20Notch4-3.delta" sparkle:deltaFrom="3" length="544594" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="6Nj2Y9OCCHL6sihLLxFeKiSqb6hnDbVzFE1bKHy23eqLxCgJVYYOThBCP256Im2mYt7eDmY/L9ykfXTPOp5ICg=="/>
             </sparkle:deltas>
-        </item>
-        <item>
-            <title>0.1.1</title>
-            <pubDate>Thu, 03 Dec 2026 16:05:53 +0200</pubDate>
-            <sparkle:version>3</sparkle:version>
-            <sparkle:shortVersionString>0.1.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://raw.githubusercontent.com/YosefAr717/adaptive-notch-releases/main/AdaptiveNotch-0.1.1.zip" length="5446170" type="application/octet-stream" sparkle:edSignature="roYe+o2i9Cyk8GpqsMHyAIifWd2f5FWEayNs/H0YejF73fXRq6WAGrO9OiVwcJhGvHpYPn3GFSCLN/D/QggSBw=="/>
         </item>
     </channel>
 </rss>
