@@ -1,0 +1,25 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Adaptive Notch</title>
+        <item>
+            <title>0.2.1</title>
+            <pubDate>Mon, 07 Dec 2026 11:49:20 +0200</pubDate>
+            <sparkle:version>13</sparkle:version>
+            <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://raw.githubusercontent.com/YosefAr717/adaptive-notch-releases/main/AdaptiveNotch-0.2.1.zip" length="10687412" type="application/octet-stream" sparkle:edSignature="YwwP1QSdCtCGx3yntSBD2qI1ovbEGL2y5py+BKhKs3BI4+rqcjXu5bM/IPTMkGGPTWBBFBjYoMkwY8MfXUKFCQ=="/>
+            <sparkle:deltas>
+                <enclosure url="https://raw.githubusercontent.com/YosefAr717/adaptive-notch-releases/main/Adaptive%20Notch13-12.delta" sparkle:deltaFrom="12" length="1561086" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="976336" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="46tIguz0lc+xsFpzEPGEhrI7Y1z5ckKDZscjr5LqyrB8CCjVeVrop0gS41Gq3SVJt34lAYCj37tCSV80wOyUBA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
+            <title>0.2.0</title>
+            <pubDate>Mon, 07 Dec 2026 10:30:39 +0200</pubDate>
+            <sparkle:version>12</sparkle:version>
+            <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://raw.githubusercontent.com/YosefAr717/adaptive-notch-releases/main/AdaptiveNotch-0.2.0.zip" length="10638223" type="application/octet-stream" sparkle:edSignature="+ToizpaDFbG25W1FTz552rsOG4gEtL/JkxFH0AkTerKx5B08mVl/KVMdrkl78bS9fISa0VwVWoX5OYjE0lHLAw=="/>
+        </item>
+    </channel>
+</rss>
